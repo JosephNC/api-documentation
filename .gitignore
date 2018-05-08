@@ -25,3 +25,4 @@ doc/
 node_modules
 
 .s3_sync
+config.bat
